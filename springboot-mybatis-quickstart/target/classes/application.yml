@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: springboot-mybatis-quickstart
+  #数据库连接信息
+  datasource:
+    type: com.alibaba.druid.pool.DruidDataSource
+    url: jdbc:mysql://localhost:3306/web01
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: Startm17
+
+#mybatis相关配置
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+
+
+##定义对象/Map集合
+#user:
+#  name: Tom
+#  age: 18
+#  gender: male
+#
+##定义数组/List集合
+#hobby:
+#    - basketball
+#    - football
+#    - tennis
+
+##在yml格式的配置文件中，如果配置项的值是以0开头的值，需要使用单引号包裹起来，因为0开头在yml中表示八进制数
